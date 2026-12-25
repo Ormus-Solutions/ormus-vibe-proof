@@ -15,6 +15,8 @@
   <img src="https://img.shields.io/badge/Claude_Code-aa8142?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code" />
 </p>
 
+**Install in one line:** see [Install](#install).
+
 > **Now maintained as [`vibe-proof-skills`](https://github.com/HermeticOrmus/vibe-proof-skills)** the drop-in `CLAUDE.md` form in the Libre skills family, cross-linked across the suite. This repository is the original standalone packaging and remains available.
 
 ---
@@ -40,14 +42,33 @@ Vibe coding gets you to working software fast. It also tends to leave behind:
 
 ## Install
 
+One line, as a Claude Code plugin:
+
 ```bash
-git clone https://github.com/HermeticOrmus/ormus-vibe-proof ~/.claude/skills/vibe-proof
+claude plugin install ormus-vibe-proof --marketplace Ormus-Solutions/ormus-vibe-proof
 ```
 
-Or as a Claude Code plugin:
+This was run on Claude Code 2.1.358. `claude plugin validate` says the one-step form needs 2.1.275 or later. On an older version, use two steps:
 
 ```bash
-claude plugin marketplace add HermeticOrmus/ormus-vibe-proof
+claude plugin marketplace add Ormus-Solutions/ormus-vibe-proof
+claude plugin install ormus-vibe-proof@ormus-vibe-proof
+```
+
+Check what was installed with `claude plugin details ormus-vibe-proof`: it lists one skill, `vibe-proof`. Installed as a plugin, the skill runs as `/ormus-vibe-proof:vibe-proof`.
+
+One line, with the [skills CLI](https://skills.sh/docs) (run with version 1.12.2):
+
+```bash
+npx skills add Ormus-Solutions/ormus-vibe-proof -g -a claude-code -y
+```
+
+This copies the skill to `~/.claude/skills/vibe-proof`, where it runs as `/vibe-proof`. To see the skill first, without installing: `npx skills add Ormus-Solutions/ormus-vibe-proof --list`.
+
+The manual way, as the fallback:
+
+```bash
+git clone https://github.com/Ormus-Solutions/ormus-vibe-proof ~/.claude/skills/vibe-proof
 ```
 
 Restart Claude Code so the skill registry picks it up.
