@@ -1,0 +1,15 @@
+{
+  "name": "ormus-vibe-proof",
+  "description": "One skill for Claude Code: /vibe-proof audits a vibe-coded full-stack app for security problems and fixes them by severity",
+  "owner": {
+    "name": "Ormus.Solutions",
+    "url": "https://github.com/Ormus-Solutions"
+  },
+  "plugins": [
+    {
+      "name": "ormus-vibe-proof",
+      "source": "./",
+      "description": "Security hardening for vibe-coded full-stack apps. Parallel audit agents, prioritized fix queue, ~10 ready-to-paste fix patterns."
+    }
+  ]
+}
